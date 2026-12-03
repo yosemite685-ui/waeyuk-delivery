@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وعيك — 70 شخصية ثلاثية الأبعاد مطابقة للمرجع</title>
+<style>
+  :root {
+    --bg: #0a0d11; --panel: #12161c; --line: #1f2731;
+    --text: #e8edf3; --muted: #93a0b0; --teal: #57d6d0; --amber: #f2a05a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "SF Arabic", "Geeza Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--teal); text-decoration: none; }
+  .wrap { width: min(1240px, 92vw); margin-inline: auto; }
+  header {
+    position: sticky; top: 0; z-index: 5; backdrop-filter: blur(12px);
+    background: rgba(10,13,17,.82); border-bottom: 1px solid var(--line);
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 0; }
+  .brand { font-weight: 700; letter-spacing: .2px; }
+  .brand span { color: var(--teal); }
+  nav a { color: var(--muted); margin-inline-start: 1.1rem; font-size: .92rem; }
+  nav a:hover { color: var(--text); }
+  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero img { width: 100%; height: min(62vh, 640px); object-fit: cover; display: block; opacity: .92; }
+  .hero .overlay {
+    position: absolute; inset: 0; display: grid; align-content: end;
+    background: linear-gradient(0deg, rgba(10,13,17,.96) 6%, rgba(10,13,17,.35) 55%, rgba(10,13,17,.1));
+    padding: 2.4rem 0 2rem;
+  }
+  h1 { font-size: clamp(1.9rem, 4.2vw, 3.3rem); margin: 0 0 .5rem; line-height: 1.25; }
+  .lede { color: #c6d0dc; max-width: 62ch; margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem; margin-top: 1.6rem; }
+  .stat { background: rgba(18,22,28,.82); border: 1px solid var(--line); border-radius: 14px; padding: .8rem 1rem; }
+  .stat b { display: block; font-size: 1.35rem; color: var(--teal); }
+  .stat small { color: var(--muted); }
+  section { padding: 4rem 0 1rem; }
+  h2 { font-size: 1.5rem; margin: 0 0 .35rem; }
+  .sub { color: var(--muted); margin: 0 0 1.8rem; max-width: 70ch; }
+  figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  figure img { width: 100%; display: block; }
+  figcaption { padding: .55rem .8rem .7rem; color: var(--muted); font-size: .85rem; }
+  figcaption span { color: var(--amber); }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+  .grid-6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+  .grid-chars { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: .7rem; }
+  .grid-chars figcaption { text-align: center; padding: .3rem; font-variant-numeric: tabular-nums; }
+  .keyart { position: relative; margin: 0; overflow: hidden; }
+  .keyart img { width: 100%; display: block; }
+  .keyart-copy {
+    position: absolute; inset: auto 0 0 0; padding: 1.2rem 1.4rem 1.4rem;
+    background: linear-gradient(0deg, rgba(10,13,17,.94), rgba(10,13,17,0));
+  }
+  .keyart-copy h3 { margin: .1rem 0 0; font-size: clamp(1.05rem, 2vw, 1.6rem); }
+  .kicker { margin: 0; color: var(--teal); font-size: .82rem; letter-spacing: .04em; }
+  .strip { width: 100%; border-radius: 16px; border: 1px solid var(--line); margin-top: 1rem; display: block; }
+  .note { color: var(--muted); font-size: .88rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: start; padding: .55rem .6rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .pill { display: inline-block; padding: .1rem .55rem; border-radius: 999px; background: rgba(87,214,208,.12); color: var(--teal); font-size: .78rem; }
+  footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 2rem 0 3rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 640px) { nav { display: none; } .hero img { height: 46vh; } }
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="brand">وعيك <span>·</span> 70 شخصية</div>
+  <nav>
+    <a href="#silhouette">الشكل</a>
+    <a href="#match">اللون</a>
+    <a href="#angles">الزوايا</a>
+    <a href="#film">الفيلم</a>
+    <a href="#group">الاستوديو</a>
+    <a href="#posters">البوسترات</a>
+    <a href="#situations">المواقف</a>
+    <a href="cast.html">دليل الكاست</a>
+    <a href="#advert">الإعلان</a>
+    <a href="#rig">الهيكل</a>
+    <a href="#characters">الشخصيات</a>
+    <a href="#delivery">التسليم</a>
+  </nav>
+</div></header>
+
+<div class="hero">
+  <img src="assets/group_hero.jpg" alt="الـ70 شخصية في الاستوديو الجماعي">
+  <div class="overlay"><div class="wrap">
+    <h1>من ورقة مرجع 2D إلى 70 أصل ثلاثي الأبعاد<br>يطابق الشكل واللون رقميًا</h1>
+    <p class="lede">خط إنتاج كامل: مجسّم لكل شخصية منحوت من ظلال ورقتها، لون مسقّط من الورقة على كل رأس،
+    QA رقمي لكل شخصية على الظلال واللون، مشهد استوديو جماعي، وطقم بوسترات لمزاجات التطبيق —
+    كله موثّق وقابل لإعادة التشغيل.</p>
+    <div class="stats">
+      <div class="stat"><b>60/70</b><small>شخصية تعبر كل بوابات المطابقة</small></div>
+      <div class="stat"><b>0.985</b><small>متوسط تطابق الظل الأمامي</small></div>
+      <div class="stat"><b>0.21 / 255</b><small>متوسط انحراف اللون</small></div>
+      <div class="stat"><b>6 × 2</b><small>بوستر مزاج × مقاسين</small></div>
+    </div>
+  </div></div>
+</div>
+
+<section id="silhouette"><div class="wrap">
+  <h2>الشكل — من ورقة 2D إلى مجسّم</h2>
+  <p class="sub">كل شخصية الآن مجسّم منحوت من ظلالها على الورقة: الأمامي والجانبي والخلفي يُقطعون في شبكة 300³ ثم يُحوّلون إلى سطح، واللون يُسقط من الورقة على كل رأس. القياس على الصورة الناتجة مقابل الورقة نفسها بعد تطبيع الحجم والنسبة.</p>
+  <div class="grid-2"><figure><video controls muted loop playsinline preload="metadata" poster="assets/WAEYUK_ARENA_ORBIT_poster.webp" style="width:100%;border-radius:16px;border:1px solid var(--line);display:block"><source src="assets/WAEYUK_ARENA_ORBIT.webm" type="video/webm"><source src="assets/WAEYUK_ARENA_ORBIT.mp4" type="video/mp4"></video><figcaption>نفس المشهد بحركة كاميرا: تأرجح ±17°، دفع داخلي 7%، وارتفاع يبدأ وينتهي بسكون</figcaption></figure><figure><img loading="lazy" src="assets/world_arena.jpg" alt="مشهد الحلبة"><figcaption>الحلبة — الـ70 على أربع منصّات داخل جدار منحنٍ، بكاميرا محسوبة على صندوق المجموعة</figcaption></figure></div>
+  <figure><img loading="lazy" src="assets/hulls_master.jpg" alt="الـ30 مجسّمًا في المشهد الرئيسي"><figcaption>الـ30 مجسّمًا في المشهد الرئيسي — 6×5، ارتفاع 1.7 م، الأقدام على الأرض</figcaption></figure>
+  <figure><img loading="lazy" src="assets/lineup_new.jpg" alt="صف الشخصيات الجديدة"><figcaption>الـ40 الجديدة على منصّة مرتفعة — كل واحدة منحوتة من ورقتها</figcaption></figure>
+  <table style="margin-top:1.4rem">
+    <tr><th>القياس</th><th>المتوسط</th><th>الأدنى</th><th>البوابة</th></tr>
+    <tr><td>الظل الأمامي (IoU)</td><td>0.985</td><td>0.908</td><td>0.950</td></tr>
+    <tr><td>الظل الجانبي (IoU)</td><td>0.990</td><td>0.959</td><td>0.950</td></tr>
+    <tr><td>الظل الخلفي (IoU)</td><td>0.942</td><td>0.780</td><td>0.900</td></tr>
+    <tr><td>انحراف اللون (RGB)</td><td>0.21</td><td>8.75 (أقصى)</td><td>≤ 12</td></tr>
+    <tr><td>شخصيات تعبر كل البوابات</td><td colspan="3">60/70</td></tr>
+  </table>
+  <p class="note" style="margin-top:1rem">10 شخصية لم تعبر كل البوابات، والسبب في كل حالة أن الورقة تناقض نفسها: ظلها الأمامي وظلها الخلفي يتطابقان بنسبة 0.72–0.89 في الاتجاهين، فلا يوجد مجسّم يرضي الاثنين. الأرقام: 22، 29، 36، 37، 40، 48، 51، 55، 58، 66. والظل الربعي على الأوراق ليس دورانًا للشخصية بل <em>وضعية ثانية</em> (الذراعان تتحركان)، لذلك يُعرض للمقارنة ولا يُبوّب.</p>
+  <figure style="margin-top:1.4rem"><a href="assets/contact_full.jpg"><img loading="lazy" src="assets/contact_top.jpg" alt="جدول مقارنة المراجع بالرندرات"></a><figcaption>جدول المقارنة: لكل شخصية أوراقها الأربع ثم الرندرات المقابلة — اضغط للتكبير</figcaption></figure>
+</div></section>
+
+
+<section id="angles"><div class="wrap">
+  <h2>اللون من كل زاوية — استيج لكل شخصية</h2>
+  <p class="sub">سبعون مشهدًا مستقلًا: لكل جسم غرفة مبنيّة من أرقامه (نوع المعماريّة من رقمه، تينت الحوائط من لون جسمه، الوهج من لمعان وسطه)، والجسم يدور في ثماني زوايا بينما الكاميرا واللمبات ثابتة. الحكم ليس على الصورة وحدها: الأداة الفاصلة تقرأ ألوان الفيرتكس مباشرة وتوزن كل مثلث بمساحته المسقطة، بلا ضوء ولا منحنى تعرّض — والرندر الملوّن والرمادي يُقدّمان كسياق لا كحكم.</p>
+  <figure><img loading="lazy" src="assets/char_angles_proof.jpg" alt="ست شخصيات في ثلاث شرايط: كما صُوّرت، وهي رمادية، ولون الدهان"><figcaption>ست شخصيات (أوسع جسم 37، وأكثر تدرّجًا 20، وجسم رمادي 56، وثلاثة من النص) — ثلاث شرايط لكل واحدة: <span>كما صُوّرت</span> · <span>رمادية تحت نفس الضوء</span> · <span>لون الدهان وحده</span></figcaption></figure>
+  <table style="margin-top:1.4rem">
+    <tr><th>المقارنة (دهان الفيرتكس)</th><th>الوسيط</th><th>الأقصى</th><th>البوابة</th></tr>
+    <tr><td>قدّام مقابل ضهر</td><td>0.09</td><td>0.51</td><td>≤ 2.0 ΔE</td></tr>
+    <tr><td>شمال مقابل يمين</td><td>0.05</td><td>0.35</td><td>≤ 2.0 ΔE</td></tr>
+    <tr><td>جنب مقابل جنب</td><td>0.08</td><td>0.74</td><td>≤ 2.0 ΔE</td></tr>
+    <tr><td>أقصى زوج متقابل من الأربعة</td><td>0.11</td><td>0.74</td><td>≤ 2.0 ΔE</td></tr>
+    <tr><td>فرق الدرجة قدّام/ضهر</td><td colspan="2">2.9°</td><td>≤ 6°</td></tr>
+    <tr><td>قصّ في الكادر</td><td colspan="2">صفر</td><td>صفر</td></tr>
+    <tr><td>شخصيات عبرت البوابة</td><td colspan="3">70 / 70 على 560 رندر</td></tr>
+  </table>
+  <p class="note" style="margin-top:1rem">أقصى فارق بين أي جهتين متقابلتين في الكاست كله 0.74 ΔE — أقل من حدّ التمييز بالعين، والأزواج الأربعة بتغطي اللفة كلها. الفرق الظاهر على الجنب تدرّج مدهون في الهيكل نفسه، لا تغيّر لون.</p>
+  <figure style="margin-top:1.4rem"><a href="assets/char_angles_sheet.jpg">    <div style="max-height:720px;overflow-y:auto">      <img loading="lazy" src="assets/char_angles_sheet.jpg" alt="سبعون شخصية × ثماني زوايا مع لون الدهان تحت كل زاوية">    </div></a>    <figcaption>الـ70 كلهم، صف لكل شخصية، ثماني زوايا، وتحت كل زاوية لون الدهان بتاعها — مرّر داخل الإطار أو اضغط للفتح كاملًا</figcaption>  </figure>
+</div></section>
+
+
+<section id="match"><div class="wrap">
+  <h2>اللون والضوء — رقميًا لا بالعين</h2>
+  <p class="sub">كل لون جسم يُقاس على البكسل داخل قناع الشخصية، ويُقارن بوسيط المرجع.
+  الفارق الأقصى 6.0/255 والمتوسط 1.36/255 على الـ70 التي مرّت على خط اللون الكامل.</p>
+  <div class="grid-3">
+<figure><img loading="lazy" src="assets/case_01.jpg" alt="الشخصية 01 مرجع مقابل رندر"><figcaption>الشخصية 01 — المرجع (يسار) مقابل الرندر (يمين)</figcaption></figure>
+<figure><img loading="lazy" src="assets/case_13.jpg" alt="الشخصية 13 مرجع مقابل رندر"><figcaption>الشخصية 13 — المرجع (يسار) مقابل الرندر (يمين)</figcaption></figure>
+<figure><img loading="lazy" src="assets/case_24.jpg" alt="الشخصية 24 مرجع مقابل رندر"><figcaption>الشخصية 24 — المرجع (يسار) مقابل الرندر (يمين)</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="group"><div class="wrap">
+  <h2>الاستوديو الجماعي</h2>
+  <p class="sub">الـ30 على مدرّج من 6 صفوف، كاميرا تُحلّ رياضيًا مقابل الصلصة الحقيقية.
+  QA: صفر شخصية مقطوعة، صفر شخصية مخفية في الزوايا الثلاث.</p>
+  <div class="grid-3">
+<figure><img loading="lazy" src="assets/group_lineup.jpg" alt="واسعة 55 مم"><figcaption>واسعة 55 مم</figcaption></figure>
+<figure><img loading="lazy" src="assets/group_three_quarter.jpg" alt="3/4 عالية 70 مم"><figcaption>3/4 عالية 70 مم</figcaption></figure>
+<figure><img loading="lazy" src="assets/group_tele_sweep.jpg" alt="تكبير جانبي 85 مم"><figcaption>تكبير جانبي 85 مم</figcaption></figure>
+  </div>
+  <table style="margin-top:1.4rem">
+    <tr><th>الزاوية</th><th>تعبئة الإطار</th><th>أدنى ظهور</th><th>Clipping داخل الشخصيات</th></tr>
+    <tr><td>واسعة 55 مم</td><td>89.7% × 51.1%</td><td>1.00</td><td>2.97%</td></tr>
+    <tr><td>3/4 عالية 70 مم</td><td>86.7% × 86.2%</td><td>0.703</td><td>2.32%</td></tr>
+    <tr><td>تكبير جانبي 85 مم</td><td>94.0% × 75.3%</td><td>0.687</td><td>5.10%</td></tr>
+  </table>
+</div></section>
+
+<section id="posters"><div class="wrap">
+  <h2>طقم الحالات النفسية</h2>
+  <p class="sub">ستة بوسترات، لكل مزاج خلفية متدرجة انبعاثية وضوء ريم بلونه — وتعريض تلقائي
+  يعيد جسم الشخصية إلى مرجعه داخل 3.3/255. مقاس رأسي 1080×1350 وعريض 1920×1080.</p>
+  <div class="grid-6">
+<figure><img loading="lazy" src="assets/poster_calm.jpg" alt="هدوء"><figcaption>هدوء · <span>01</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/poster_warm.jpg" alt="دفء"><figcaption>دفء · <span>05</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/poster_stress.jpg" alt="توتر"><figcaption>توتر · <span>13</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/poster_focus.jpg" alt="تركيز"><figcaption>تركيز · <span>20</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/poster_night.jpg" alt="ليل"><figcaption>ليل · <span>24</span></figcaption></figure>
+<figure><img loading="lazy" src="assets/poster_hope.jpg" alt="أمل"><figcaption>أمل · <span>30</span></figcaption></figure>
+  </div>
+  <img class="strip" loading="lazy" src="assets/poster_wide.jpg" alt="بوستر ليلي عريض">
+</div></section>
+
+<section id="situations"><div class="wrap">
+  <h2>مواقف نفسية — الشخصيات كمحرّك مشاهد</h2>
+  <p class="sub">الحلقة المغلقة التي بُنيت من أجلها الشخصيات: 23 موقفًا مسرحيًا بلا نص، الحوار كله في المسافة والاتجاه والضوء. ستة مواقف جماعية (العزلة، المواجهة، الدعم، الاستبعاد، المرآة، ضغط الجماعة)، وخمسة حميمة لا يتجاوز فيها الكادر جسمين (الصمت، الاعتذار، الرفض، الإصلاح، الوداع)، وأربعة تُقرأ من اتجاه الجسد لا من الوجه (الغيرة، الخذلان، الأمل، التضامن)، وتمانية داخلية (الاكتشاف، التركيز، الوضوح، الصنعة، الشرارة، الانطلاق، المشورة، الاكتمال) — الرفض والاعتذار يقعان في الكتف لا في الكلام. لا شيء موضوع باليد في الإطار — كل جسم يقرأ داخل حدوده.</p>
+  <video controls muted loop playsinline preload="metadata" poster="assets/WAEYUK_TABLEAUX_REEL_poster.webp" style="width:100%;border-radius:16px;border:1px solid var(--line);display:block"><source src="assets/WAEYUK_TABLEAUX_REEL.webm" type="video/webm"><source src="assets/WAEYUK_TABLEAUX_REEL.mp4" type="video/mp4"></video>
+  <h3 style="margin-top:2.2rem">مواقف بين الناس</h3>
+  <div class="grid-3">
+<figure id="sit-isolation" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_isolation.jpg" alt="العزلة وسط الجماعة"><figcaption><b>العزلة وسط الجماعة</b> <span style="color:#8fa6b8">— Isolation in a group</span><br>ثمانية في حلقة دافئة، والتاسع واقف خارجها بمسافة لا يعبرها أحد<br><span style="color:#7f93a6;font-size:.86rem">بشوش (06)، فرحان (19)، حضون (23)، بهيج (43)، مؤنس (56)، حبيب (59)، رحاب (52)، نسيم (41)، دمع (15)</span></figcaption></figure>
+<figure id="sit-confrontation" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_confrontation.jpg" alt="المواجهة"><figcaption><b>المواجهة</b> <span style="color:#8fa6b8">— Confrontation</span><br>اثنان على مسافة ذراع، وستة يشاهدون — الكاميرا منخفضة لأن الأرض هي ما يُقتسم<br><span style="color:#7f93a6;font-size:.86rem">فلفول (11)، درع (42)، هادي (04)، رزين (46)، حكيم (12)، نور (30)، سكون (39)، أصيل (29)</span></figcaption></figure>
+<figure id="sit-support" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_support.jpg" alt="الدعم"><figcaption><b>الدعم</b> <span style="color:#8fa6b8">— Support</span><br>واحد في المركز وسبعة حوله بلا حلقة مغلقة — الفراغ بينهم هو المساحة الآمنة<br><span style="color:#7f93a6;font-size:.86rem">شافي (36)، عطاء (13)، سند (33)، منصت (20)، حضون (23)، رحاب (52)، هادي (04)، جود (48)</span></figcaption></figure>
+<figure id="sit-exclusion" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_exclusion.jpg" alt="الاستبعاد"><figcaption><b>الاستبعاد</b> <span style="color:#8fa6b8">— Exclusion</span><br>ستة كتفًا بكتف وظهرهم للكاميرا، والسابع خلفهم بخطوة لم تُقبل<br><span style="color:#7f93a6;font-size:.86rem">ضحّوك (07)، فرحان (19)، مرح (54)، بشوش (06)، مؤنس (56)، بهيج (43)، لبيس (50)</span></figcaption></figure>
+<figure id="sit-mirror" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_mirror.jpg" alt="المرآة"><figcaption><b>المرآة</b> <span style="color:#8fa6b8">— Mirror self</span><br>الشخصية نفسها مرتين على محور واحد: واحدة مضاءة بدفء، والأخرى برد — الحوار مع الذات<br><span style="color:#7f93a6;font-size:.86rem">وعيّ (01)، وعيّ (01)</span></figcaption></figure>
+<figure id="sit-pressure" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_pressure.jpg" alt="ضغط الجماعة"><figcaption><b>ضغط الجماعة</b> <span style="color:#8fa6b8">— Group pressure</span><br>عشرة في حلقة ضيقة، والكاميرا فوقهم: الحلقة تُقرأ من الظهور، والمركز من فوق الأكتاف<br><span style="color:#7f93a6;font-size:.86rem">قطرة (08)، عزوم (09)، درع (42)، فلفول (11)، تاج (28)، وتد (44)، رزين (46)، صامد (57)، حكيم (12)، صبور (31)، أصيل (29)</span></figcaption></figure>
+<figure id="sit-jealousy" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_jealousy.jpg" alt="الغيرة"><figcaption><b>الغيرة</b> <span style="color:#8fa6b8">— Jealousy</span><br>اثنان متلاصقان، وثالث يراقب من مسافة لا يدخلها — الغيرة تُقرأ من اتجاه الجسد لا من الوجه<br><span style="color:#7f93a6;font-size:.86rem">حبيب (59)، حضون (23)، قطرة (08)</span></figcaption></figure>
+<figure id="sit-betrayal" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_betrayal.jpg" alt="الخذلان"><figcaption><b>الخذلان</b> <span style="color:#8fa6b8">— Betrayal</span><br>واحد يطالب بحقيقة، والآخر يدير كتفه بابتسامة، وثالث خلفهما يرى ما بين السطور<br><span style="color:#7f93a6;font-size:.86rem">سديد (55)، لبيس (50)، بصيرة (38)</span></figcaption></figure>
+<figure id="sit-hope" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_hope.jpg" alt="الأمل"><figcaption><b>الأمل</b> <span style="color:#8fa6b8">— Hope</span><br>واحد وحده لكنه ليس معزولًا: وجهه للضوء والكاميرا خلفه — الأمل اتجاه لا مسافة<br><span style="color:#7f93a6;font-size:.86rem">أمل (10)</span></figcaption></figure>
+<figure id="sit-solidarity" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_solidarity.jpg" alt="التضامن"><figcaption><b>التضامن</b> <span style="color:#8fa6b8">— Solidarity</span><br>كتفان لكتف في مواجهة تهديد خارج الكادر — الكاميرا خلفهما: الظهور هو الجملة<br><span style="color:#7f93a6;font-size:.86rem">جسور (16)، صامد (57)</span></figcaption></figure>
+  </div>
+  <h3 style="margin-top:2.2rem">مواقف حميمة — جسمان في الكادر</h3>
+  <div class="grid-3">
+<figure id="sit-silence" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_silence.jpg" alt="الصمت"><figcaption><b>الصمت</b> <span style="color:#8fa6b8">— Silence</span><br>اثنان على مسافة نَفَس واحد، كلٌّ يدير كتفه للآخر — ما لا يُقال هو المسافة نفسها<br><span style="color:#7f93a6;font-size:.86rem">دمع (15)، منصت (20)</span></figcaption></figure>
+<figure id="sit-apology" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_apology.jpg" alt="الاعتذار"><figcaption><b>الاعتذار</b> <span style="color:#8fa6b8">— Apology</span><br>واحد بيمدّ اعتذاره على ١٫١٣ م، والتاني بيرد بكتفه على ١٫٤١ م — الـ٢٨ سم الزيادة هما الفرق بين طلب بيوصل وطلب بيترد<br><span style="color:#7f93a6;font-size:.86rem">سديد (55)، فلفول (11)</span></figcaption></figure>
+<figure id="sit-refusal" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_refusal.jpg" alt="الرفض"><figcaption><b>الرفض</b> <span style="color:#8fa6b8">— Refusal</span><br>يدٌ تُقدَّم من بعيد، ودرعٌ يدور تلات تربع دورة — الرفض يقع في الكتف لا في الوجه، والمسافة اللي اتفتحت هي الإجابة<br><span style="color:#7f93a6;font-size:.86rem">عطاء (13)، درع (42)</span></figcaption></figure>
+<figure id="sit-repair" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_repair.jpg" alt="الإصلاح"><figcaption><b>الإصلاح</b> <span style="color:#8fa6b8">— Repair</span><br>بعد الخلاف: واحد يفتح المسافة وواحد يقبلها — الضوء نفسه ينزل بينهما لا فوقهما<br><span style="color:#7f93a6;font-size:.86rem">شافي (36)، فلفول (11)</span></figcaption></figure>
+<figure id="sit-farewell" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_farewell.jpg" alt="الوداع"><figcaption><b>الوداع</b> <span style="color:#8fa6b8">— Farewell</span><br>المسافة اللي بتفضل بعد ما القرار يتاخد: الاتنين لسه في الكادر، بس واحد بقى ظهرًا والخط بينهم هو آخر حد اتقابلوا عنده<br><span style="color:#7f93a6;font-size:.86rem">دمع (15)، نسيم (41)</span></figcaption></figure>
+  </div>
+  <h3 style="margin-top:2.2rem">مواقف داخلية — اللي بيحصل جوه</h3>
+  <div class="grid-3">
+<figure id="sit-discovery" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_discovery.jpg" alt="الاكتشاف"><figcaption><b>الاكتشاف</b> <span style="color:#8fa6b8">— Discovery</span><br>تلاتة بيتقدموا نفس البقعة الضوئية — الدهشة مش في اللي لقوه، في إن التلاتة شافوه في نفس اللحظة<br><span style="color:#7f93a6;font-size:.86rem">بابل (21)، قزح (17)، خيّالة (05)</span></figcaption></figure>
+<figure id="sit-focus" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_focus.jpg" alt="التركيز"><figcaption><b>التركيز</b> <span style="color:#8fa6b8">— Focus</span><br>أربعة في غرفة واحدة: واحد حاضر تمامًا في النقطة، واحد شايف التفاصيل، واحد بيحلّل من بعيد — والفارق بينهم مسافة مش ذكاء<br><span style="color:#7f93a6;font-size:.86rem">يقظ (32)، لمّاح (61)، فطن (51)، فهيم (14)</span></figcaption></figure>
+<figure id="sit-clarity" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_clarity.jpg" alt="الوضوح"><figcaption><b>الوضوح</b> <span style="color:#8fa6b8">— Clarity</span><br>واحد واقف في النور شايف، وواحد متأمل من بره الضوء، وواحد لسه بره خالص — الوضوح مش حالة، مسافة بتتقصّر<br><span style="color:#7f93a6;font-size:.86rem">صفاء (35)، مجرّة (26)، وميض (34)</span></figcaption></figure>
+<figure id="sit-craft" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_craft.jpg" alt="الصنعة"><figcaption><b>الصنعة</b> <span style="color:#8fa6b8">— Craft</span><br>الإبداع مش لحظة إلهام: واحد بيعمل، واحد ولّع الفكرة، وواحد واثق إنها هتطلع — الخط الأرضي أقرب للتلاتة من أي كلام<br><span style="color:#7f93a6;font-size:.86rem">ريشة (27)، وقاد (66)، لولو (18)</span></figcaption></figure>
+<figure id="sit-spark" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_spark.jpg" alt="الشرارة"><figcaption><b>الشرارة</b> <span style="color:#8fa6b8">— The spark</span><br>أربع ضهرات لنفس الاتجاه وخط واحد قدامهم — الشغف مش في الوش، في إن الأربعة اتحركوا في نفس الثانية<br><span style="color:#7f93a6;font-size:.86rem">شعلة (40)، طموح (24)، همّام (45)، صاعد (69)</span></figcaption></figure>
+<figure id="sit-release" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_release.jpg" alt="الانطلاق"><figcaption><b>الانطلاق</b> <span style="color:#8fa6b8">— Release</span><br>واحد سبق بخطوتين والمسافة بينه وبين التلاتة بقت قرارًا — الحرية بتتقاس باللي سايبه وراك مش باللي قدامك<br><span style="color:#7f93a6;font-size:.86rem">طليق (58)، بوصلة (49)، جسور (63)، وثاب (37)</span></figcaption></figure>
+<figure id="sit-counsel" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_counsel.jpg" alt="المشورة"><figcaption><b>المشورة</b> <span style="color:#8fa6b8">— Counsel</span><br>نصيحة بتتقال للي لسه في الأول، وفي الضهر واحد بيعرف السر وواحد بيحب — الأمان مش في الكلام، في مين واقف وراك<br><span style="color:#7f93a6;font-size:.86rem">نونو (22)، ناصح (53)، مأمون (67)، عاطف (62)، وثيق (68)</span></figcaption></figure>
+<figure id="sit-wholeness" style="scroll-margin-top:5rem"><img loading="lazy" src="assets/tableau_wholeness.jpg" alt="الاكتمال"><figcaption><b>الاكتمال</b> <span style="color:#8fa6b8">— Wholeness</span><br>تمانية على الدايرة وواحد واقف بره الخط — الاكتمال مش إن الكل جوه، إن اللي بره لسه في الكادر<br><span style="color:#7f93a6;font-size:.86rem">تمام (70)، إشراق (47)، نبض (25)، نديّ (65)، وتيرة (64)، دؤوب (60)، شطّور (02)، نعسان (03)، قطرة (08)</span></figcaption></figure>
+  </div>
+  <h3 style="margin-top:2.6rem">الكتيّب — المواقف على ورق</h3>
+  <div style="display:grid;grid-template-columns:220px 1fr;gap:1.4rem;align-items:start;margin-top:1rem">
+    <div><img loading="lazy" src="assets/print_kit_cover.jpg" alt="غلاف الكتيّب" style="width:100%;border-radius:12px;border:1px solid var(--line);display:block"></div>
+    <div>
+      <p class="sub" style="margin-top:0">نسخة A4 من نفس المشاهد: صفحة لكل موقف — اللقطة، العنوان، الجملة اللي بيقولها الموقف، وجدول الكاست بالمسافة المقاسة لكل جسم، وأرقام الفحص. وبعد المواقف صفحات «معمل الكاست»: نفس الحجب بالحرف وجسم واحد اتغيّر، بلقطتين بنفس الحجم عشان الفرق يبان. وفي آخرها دليل اختيار بيربط كل شخصية من الـ٧٠ بالمواقف اللي بتقف فيها، عشان تختار الجسم بالطبيعة مش بالرقم. الملف مبني من نفس بيانات المشاهد — مش مكتوب بيد.</p>
+      <p class="note" style="margin:.4rem 0 1rem">٣٣ صفحة · 3.3 م.ب · عربي متصل واتجاه RTL · جاهز للطباعة على A4</p>
+      <a href="assets/WAEYUK_TABLEAUX_PRINT.pdf" style="display:inline-block;padding:.55rem 1.1rem;border-radius:10px;border:1px solid var(--line);color:#8fc7ff;text-decoration:none">افتح الـ PDF</a>
+    </div>
+  </div>
+  <h3 style="margin-top:2.6rem">دليل الكاست — الـ٧٠ على ورق</h3>
+  <div style="display:grid;grid-template-columns:220px 1fr;gap:1.4rem;align-items:start;margin-top:1rem">
+    <div><img loading="lazy" src="assets/cast_book_cover.jpg" alt="غلاف دليل الكاست" style="width:100%;border-radius:12px;border:1px solid var(--line);display:block"></div>
+    <div>
+      <p class="sub" style="margin-top:0">صفحة لكل شخصية، والشخصية كلها في صفحتها: أربع زوايا من ورقة المرجع فوق، وأربع زوايا من المجسّم تحتها بنفس الارتفاع، وتحتهم أرقام التطابق واللون والطبيعة، ولقطة من المواقف اللي وقفت فيها. الأسماء والأرقام كلها مقروءة من الصفحة نفسها في الفحص — مش مكتوبة بيد.</p>
+      <p class="note" style="margin:.4rem 0 1rem">٧٢ صفحة · 11.4 م.ب · صفحة لكل جسم · لينك مباشر من دليل الكاست على الويب لصفحة كل شخصية</p>
+      <a href="assets/WAEYUK_CAST_BOOK.pdf" style="display:inline-block;padding:.55rem 1.1rem;border-radius:10px;border:1px solid var(--line);color:#8fc7ff;text-decoration:none">افتح الـ PDF</a>
+    </div>
+  </div>
+  <h3 style="margin-top:2.4rem">معمل الكاست — نفس الموقف بجسم مختلف</h3>
+  <p class="sub">ستّ تجارب على أربعة مواقف: كل واحدة اتصورت مرتين بنفس الكاميرا والإضاءة والعلامة الأرضية ونفس المسافة بالمتر، والفرق الوحيد جسم واحد اتبدّل. موقفان منهم اتصوروا بتلات مراكز مختلفة (العزلة وضغط الجماعة)، عشان يبان إن نفس الحلقة بتحكي حكاية تانية لما الجسم اللي في نصّها يتغيّر. لو القراءة اتغيرت، فالكاست نفسه بيمثل نص المشهد — وممكن تختار الثنائي اللي يشبه الحالة اللي بتشتغل عليها بدل اللي اترندر بالصدفة. مقارنة الـ A/B بالقطع المباشر (مفيش تلاشي) عشان تشوف اللي اتغير في جسم واحد: 6 أزواج.</p>
+  <p class="note" style="margin:.2rem 0 1.2rem">الأرقام دي مقاسة على البكسل مش موصوفة: لوحة الغرفة الفاضية — نفس الكاميرا ونفس الإضاءة والكاست مخفي — طلعت مطابقة في الستة (فرق ٠ من ٢٥٥)، والفرق بين اللقطتين محصور في ٤٪–٣٥٪ من الكادر، والموضع اللي اتغيّر اترسم من جديد بنسبة ٥١٪–٩٣٪ من مساحته. الكاميرا والإضاءة والعلامات ما اتحركوش ولا بكسل.</p>
+  <video controls muted loop playsinline preload="metadata" poster="assets/WAEYUK_VARIANTS_AB_poster.webp" style="width:100%;border-radius:16px;border:1px solid var(--line);display:block"><source src="assets/WAEYUK_VARIANTS_AB.webm" type="video/webm"><source src="assets/WAEYUK_VARIANTS_AB.mp4" type="video/mp4"></video>
+  <p class="note" style="margin:0 0 1.2rem">الورقة الكاملة للأزواج الستة: <a href="assets/variants_sheet.jpg" style="color:#8fc7ff">VARIANTS_SHEET.jpg</a></p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_apology.jpg" alt="الاعتذار A"><figcaption><b>أ</b> — سديد (55)، فلفول (11)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_apology_b.jpg" alt="الاعتذار — كاست بديل B"><figcaption><b style="color:#e8c98a">ب</b> — سديد (55)، درع (42)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الاعتذار ونفس الكتف، لكن اللي بيستقبله عنده حدود: الاعتذار بيقع على درع ويفضل معلّقًا في الهوا</p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_isolation.jpg" alt="العزلة وسط الجماعة A"><figcaption><b>أ</b> — بشوش (06)، فرحان (19)، حضون (23)، بهيج (43)، مؤنس (56)، حبيب (59)، رحاب (52)، نسيم (41)، دمع (15)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_isolation_b.jpg" alt="العزلة — كاست بديل B"><figcaption><b style="color:#e8c98a">ب</b> — بشوش (06)، فرحان (19)، حضون (23)، بهيج (43)، مؤنس (56)، حبيب (59)، رحاب (52)، نسيم (41)، قطرة (08)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الحلقة ونفس المسافة تمامًا، لكن المعزول بقى الجسم الأكثر تفاعلًا: العزلة هنا رفضٌ يحدث أمام الناس، لا انسحابٌ هادئ</p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_isolation.jpg" alt="العزلة وسط الجماعة A"><figcaption><b>أ</b> — بشوش (06)، فرحان (19)، حضون (23)، بهيج (43)، مؤنس (56)، حبيب (59)، رحاب (52)، نسيم (41)، دمع (15)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_isolation_c.jpg" alt="العزلة — مركز ثالث B"><figcaption><b style="color:#e8c98a">ب</b> — بشوش (06)، فرحان (19)، حضون (23)، بهيج (43)، مؤنس (56)، حبيب (59)، رحاب (52)، نسيم (41)، طليق (58)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الحلقة ونفس المسافة، لكن الجسم اللي برّاها مش متألم: الوحدة اختيار (طليق)، والحلقة هي اللي بتحتاج — مش هو</p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_pressure.jpg" alt="ضغط الجماعة A"><figcaption><b>أ</b> — قطرة (08)، عزوم (09)، درع (42)، فلفول (11)، تاج (28)، وتد (44)، رزين (46)، صامد (57)، حكيم (12)، صبور (31)، أصيل (29)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_pressure_b.jpg" alt="ضغط الجماعة — كاست بديل B"><figcaption><b style="color:#e8c98a">ب</b> — سكون (39)، عزوم (09)، درع (42)، فلفول (11)، تاج (28)، وتد (44)، رزين (46)، صامد (57)، حكيم (12)، صبور (31)، أصيل (29)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الدايرة على نفس النقطة، لكن الجسم اللي في النص مش بيتكسر: الضغط بقى يُقرأ كفشل الجماعة، لا كخوف الفرد</p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_pressure.jpg" alt="ضغط الجماعة A"><figcaption><b>أ</b> — قطرة (08)، عزوم (09)، درع (42)، فلفول (11)، تاج (28)، وتد (44)، رزين (46)، صامد (57)، حكيم (12)، صبور (31)، أصيل (29)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_pressure_c.jpg" alt="ضغط الجماعة — مركز ثالث B"><figcaption><b style="color:#e8c98a">ب</b> — نور (30)، عزوم (09)، درع (42)، فلفول (11)، تاج (28)، وتد (44)، رزين (46)، صامد (57)، حكيم (12)، صبور (31)، أصيل (29)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الدايرة على نفس النقطة، لكن المركز مش بيقاوم (نور): الضغط بيفقد هدفه، والدايرة هي اللي بتفك — التكلفة على الجماعة</p>
+  <div class="ab-row" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;margin:0 0 .4rem">
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_repair.jpg" alt="الإصلاح A"><figcaption><b>أ</b> — شافي (36)، فلفول (11)</figcaption></figure>
+    <figure style="margin:0"><img loading="lazy" src="assets/tableau_repair_b.jpg" alt="الإصلاح — كاست بديل B"><figcaption><b style="color:#e8c98a">ب</b> — شافي (36)، درع (42)</figcaption></figure>
+  </div>
+  <p class="note" style="margin:0 0 1.4rem">نفس الـ28 درجة، لكن الكتف اللي بيلين محميٌّ بحدود: درجة واحدة من اللين بقت إنجازًا مش تفصيلة</p>
+  <p class="note" style="margin-top:1rem">تحقق رقمي بمقارنة كل مشهد بلوحته الفارغة (نفس الكاميرا والإضاءة بدون الشخصيات): كل جسم له بكسل خاص به، صفر جسم أسود أو مسطّح، و23/23 مشهد يعبر فحص المسافة. ملف المشاهد: <code>outputs/WAEYUK_TABLEAUX.blend</code> — كل موقف مشهد مستقل.</p>
+</div></section>
+
+
+<section id="advert"><div class="wrap">
+  <h2>الاستخدام الإعلاني</h2>
+  <p class="sub">مشهد إعلاني مستقل: شخصيات 01 و13 و24 في قوس، هاتف يحمل شاشة التطبيق الحقيقية، وأرضية عاكسة. التعريض محلول رقميًا (وسيط 110/255، Clipping 2.6%) والقصّات الثلاثة محسوبة من صندوق كل شخصية حتى لا يُقطع وجه.</p>
+  <figure class="keyart"><img loading="lazy" src="assets/advert_wide.jpg" alt="عرض إعلاني ثلاثي الشخصيات"><div class="keyart-copy"><p class="kicker">وعيك · الحملة</p><h3>تطبيق واحد، ثلاث حالات، نتيجة واحدة</h3></div></figure>
+  <div class="grid-2" style="margin-top:1rem"><figure><img loading="lazy" src="assets/advert_cinema.jpg" alt="قصّة سينمائية 2.39:1"><figcaption>2.39:1 — قصّة سينمائية</figcaption></figure><figure><img loading="lazy" src="assets/advert_square.jpg" alt="قصّة مربعة على الهاتف"><figcaption>1:1 — قصّة على الهاتف</figcaption></figure>  </div>
+</div></section>
+
+<section id="rig"><div class="wrap">
+  <h2>هيكل عظمي وأنيميشن خامل</h2>
+  <p class="sub">الهيكل مبني على مقاسات الشخصية نفسها (مسح مقاطع عرضية، مش قالب بشري جاهز): 20 عظمة منها 19 مشوّهة. الأوزان انتشرت على أربع عظام لكل رأس بنعومة على الحواف — أقصى استطالة حرف 1.006× (البوابة 2.0×).</p>
+  <video controls muted loop playsinline autoplay preload="metadata" poster="assets/WAEYUK_RIG_IDLE_poster.webp" style="width:100%;border-radius:16px;border:1px solid var(--line);display:block"><source src="assets/WAEYUK_RIG_IDLE.webm" type="video/webm"><source src="assets/WAEYUK_RIG_IDLE.mp4" type="video/mp4"></video>
+  <div class="grid-3" style="margin-top:1rem">
+<figure><img loading="lazy" src="assets/rig_pose_rest.webp" alt="وضع الراحة"><figcaption>وضع الراحة</figcaption></figure>
+<figure><img loading="lazy" src="assets/rig_pose_arm.webp" alt="رفع الذراع"><figcaption>رفع الذراع</figcaption></figure>
+<figure><img loading="lazy" src="assets/rig_pose_twist.webp" alt="لفّ الجذع"><figcaption>لفّ الجذع</figcaption></figure>
+  </div>
+  <table style="margin-top:1.4rem">
+    <tr><th>القياس</th><th>القيمة</th></tr>
+    <tr><td>رؤوس / حواف</td><td>918,565 رأس — 306,966 وجه</td></tr>
+    <tr><td>عظام</td><td>20 (19 مشوّهة)</td></tr>
+    <tr><td>تأثيرات لكل رأس</td><td>4 (0 رأس بلا وزن)</td></tr>
+    <tr><td>أقصى استطالة حرف</td><td>1.006× — P99.9 عند 1.000×</td></tr>
+    <tr><td>حلقة الخمول</td><td>96 إطار @ 24fps — وصل 1.02× من حركة الإطار العادي</td></tr>
+  </table>
+</div></section>
+
+<section id="film"><div class="wrap">
+  <h2>فيلم الافتتاحية</h2>
+  <p class="sub">دولي بطيء 5 ثوانٍ على الاستوديو الجماعي: الكاميرا تبدأ أوسع 16% وتستقر بالضبط على الزاوية الواسعة المحلولة رياضيًا.</p>
+  <video controls muted loop playsinline preload="metadata" poster="assets/WAEYUK_GROUP_INTRO_poster.webp" style="width:100%;border-radius:16px;border:1px solid var(--line);display:block"><source src="assets/WAEYUK_GROUP_INTRO.webm" type="video/webm"><source src="assets/WAEYUK_GROUP_INTRO.mp4" type="video/mp4"></video>
+</div></section>
+
+<section id="characters"><div class="wrap">
+  <h2>الـ70 شخصية</h2>
+  <p class="sub">رندر بورتريه لكل شخصية من مشهد QA الموحّد (خلفية داكنة، إضاءة معايرة).
+  الأصول الكاملة: GLB وFBX وTurnable 360° لكل واحدة.</p>
+  <div class="grid-chars">
+<figure><img loading="lazy" src="assets/char_01.jpg" alt="الشخصية 01"><figcaption>01</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_02.jpg" alt="الشخصية 02"><figcaption>02</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_03.jpg" alt="الشخصية 03"><figcaption>03</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_04.jpg" alt="الشخصية 04"><figcaption>04</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_05.jpg" alt="الشخصية 05"><figcaption>05</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_06.jpg" alt="الشخصية 06"><figcaption>06</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_07.jpg" alt="الشخصية 07"><figcaption>07</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_08.jpg" alt="الشخصية 08"><figcaption>08</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_09.jpg" alt="الشخصية 09"><figcaption>09</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_10.jpg" alt="الشخصية 10"><figcaption>10</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_11.jpg" alt="الشخصية 11"><figcaption>11</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_12.jpg" alt="الشخصية 12"><figcaption>12</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_13.jpg" alt="الشخصية 13"><figcaption>13</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_14.jpg" alt="الشخصية 14"><figcaption>14</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_15.jpg" alt="الشخصية 15"><figcaption>15</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_16.jpg" alt="الشخصية 16"><figcaption>16</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_17.jpg" alt="الشخصية 17"><figcaption>17</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_18.jpg" alt="الشخصية 18"><figcaption>18</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_19.jpg" alt="الشخصية 19"><figcaption>19</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_20.jpg" alt="الشخصية 20"><figcaption>20</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_21.jpg" alt="الشخصية 21"><figcaption>21</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_22.jpg" alt="الشخصية 22"><figcaption>22</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_23.jpg" alt="الشخصية 23"><figcaption>23</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_24.jpg" alt="الشخصية 24"><figcaption>24</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_25.jpg" alt="الشخصية 25"><figcaption>25</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_26.jpg" alt="الشخصية 26"><figcaption>26</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_27.jpg" alt="الشخصية 27"><figcaption>27</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_28.jpg" alt="الشخصية 28"><figcaption>28</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_29.jpg" alt="الشخصية 29"><figcaption>29</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_30.jpg" alt="الشخصية 30"><figcaption>30</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_31.jpg" alt="الشخصية 31"><figcaption>31</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_32.jpg" alt="الشخصية 32"><figcaption>32</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_33.jpg" alt="الشخصية 33"><figcaption>33</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_34.jpg" alt="الشخصية 34"><figcaption>34</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_35.jpg" alt="الشخصية 35"><figcaption>35</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_36.jpg" alt="الشخصية 36"><figcaption>36</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_37.jpg" alt="الشخصية 37"><figcaption>37</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_38.jpg" alt="الشخصية 38"><figcaption>38</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_39.jpg" alt="الشخصية 39"><figcaption>39</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_40.jpg" alt="الشخصية 40"><figcaption>40</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_41.jpg" alt="الشخصية 41"><figcaption>41</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_42.jpg" alt="الشخصية 42"><figcaption>42</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_43.jpg" alt="الشخصية 43"><figcaption>43</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_44.jpg" alt="الشخصية 44"><figcaption>44</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_45.jpg" alt="الشخصية 45"><figcaption>45</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_46.jpg" alt="الشخصية 46"><figcaption>46</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_47.jpg" alt="الشخصية 47"><figcaption>47</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_48.jpg" alt="الشخصية 48"><figcaption>48</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_49.jpg" alt="الشخصية 49"><figcaption>49</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_50.jpg" alt="الشخصية 50"><figcaption>50</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_51.jpg" alt="الشخصية 51"><figcaption>51</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_52.jpg" alt="الشخصية 52"><figcaption>52</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_53.jpg" alt="الشخصية 53"><figcaption>53</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_54.jpg" alt="الشخصية 54"><figcaption>54</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_55.jpg" alt="الشخصية 55"><figcaption>55</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_56.jpg" alt="الشخصية 56"><figcaption>56</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_57.jpg" alt="الشخصية 57"><figcaption>57</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_58.jpg" alt="الشخصية 58"><figcaption>58</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_59.jpg" alt="الشخصية 59"><figcaption>59</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_60.jpg" alt="الشخصية 60"><figcaption>60</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_61.jpg" alt="الشخصية 61"><figcaption>61</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_62.jpg" alt="الشخصية 62"><figcaption>62</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_63.jpg" alt="الشخصية 63"><figcaption>63</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_64.jpg" alt="الشخصية 64"><figcaption>64</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_65.jpg" alt="الشخصية 65"><figcaption>65</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_66.jpg" alt="الشخصية 66"><figcaption>66</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_67.jpg" alt="الشخصية 67"><figcaption>67</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_68.jpg" alt="الشخصية 68"><figcaption>68</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_69.jpg" alt="الشخصية 69"><figcaption>69</figcaption></figure>
+<figure><img loading="lazy" src="assets/char_70.jpg" alt="الشخصية 70"><figcaption>70</figcaption></figure>
+  </div>
+  <h3 style="margin:2.4rem 0 .8rem">عيّنة من الدوران 360°</h3>
+  <div class="grid-3">
+<figure><img loading="lazy" src="assets/turntable_01.webp" alt="دوران 360 للشخصية 01"><figcaption>01 · 360°</figcaption></figure>
+<figure><img loading="lazy" src="assets/turntable_13.webp" alt="دوران 360 للشخصية 13"><figcaption>13 · 360°</figcaption></figure>
+<figure><img loading="lazy" src="assets/turntable_24.webp" alt="دوران 360 للشخصية 24"><figcaption>24 · 360°</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+  <h2>ملفات التسليم</h2>
+  <div class="grid-2">
+    <div>
+      <table>
+        <tr><th>الأصل</th><th>الصيغة</th><th>العدد</th></tr>
+        <tr><td>مشهد مرجعي مطابق</td><td>.blend (مضغوط الحزم)</td><td>1</td></tr>
+        <tr><td>استوديو جماعي</td><td>.blend + 3 رندرات</td><td>1</td></tr>
+        <tr><td>طقم بوسترات</td><td>.blend + 36 صورة</td><td>1</td></tr>
+        <tr><td>أصول اللعبة</td><td>GLB (Draco)</td><td>70 / 70</td></tr>
+        <tr><td>أصول اللعبة</td><td>FBX (الهيكل العظمي)</td><td>30</td></tr>
+        <tr><td>دوران 360°</td><td>WebP + poster</td><td>30</td></tr>
+        <tr><td>أوراق هيرو</td><td>PNG</td><td>30 + 2</td></tr>
+      </table>
+    </div>
+    <div>
+      <p class="pill">QA موثّق</p>
+      <p class="note">تقارير JSON لكل مرحلة: ألوان، حدود، تعرّض، رؤية، مطابقة بوسترات.
+      كل سكربت يعمل من جديد على نفس الملف لإعادة إنتاج الأرقام.</p>
+      <p class="note">هذه الصفحة تعمل من القرص مباشرة — لا سيرفر ولا خطوط خارجية ولا CDN.
+      للاستخدام على الويب ارفع المجلد كما هو.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  وعيك · خط إنتاج الشخصيات ثلاثية الأبعاد — 70 شخصية، مطابقة لونية رقمية، حلبة، استوديو جماعي، وبوسترات مزاج.
+</div></footer>
+
+</body>
+</html>

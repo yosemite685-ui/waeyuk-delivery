@@ -1,0 +1,1119 @@
+{
+ "page": "index.html",
+ "assets": [
+  {
+   "name": "group_hero.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "bytes": 152467
+  },
+  {
+   "name": "group_lineup.jpg",
+   "size": [
+    960,
+    540
+   ],
+   "bytes": 70294
+  },
+  {
+   "name": "group_three_quarter.jpg",
+   "size": [
+    960,
+    540
+   ],
+   "bytes": 76418
+  },
+  {
+   "name": "group_tele_sweep.jpg",
+   "size": [
+    960,
+    540
+   ],
+   "bytes": 64926
+  },
+  {
+   "name": "case_01.jpg",
+   "size": [
+    1200,
+    417
+   ],
+   "bytes": 59957
+  },
+  {
+   "name": "case_13.jpg",
+   "size": [
+    1200,
+    417
+   ],
+   "bytes": 63960
+  },
+  {
+   "name": "case_24.jpg",
+   "size": [
+    1200,
+    417
+   ],
+   "bytes": 46910
+  },
+  {
+   "name": "poster_calm.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 29884
+  },
+  {
+   "name": "poster_warm.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 26956
+  },
+  {
+   "name": "poster_stress.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 27553
+  },
+  {
+   "name": "poster_focus.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 39657
+  },
+  {
+   "name": "poster_night.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 29040
+  },
+  {
+   "name": "poster_hope.jpg",
+   "size": [
+    540,
+    675
+   ],
+   "bytes": 22605
+  },
+  {
+   "name": "poster_wide.jpg",
+   "size": [
+    1280,
+    720
+   ],
+   "bytes": 42415
+  },
+  {
+   "name": "tableau_isolation.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 56311
+  },
+  {
+   "name": "tableau_confrontation.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 59212
+  },
+  {
+   "name": "tableau_support.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 96002
+  },
+  {
+   "name": "tableau_exclusion.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 76098
+  },
+  {
+   "name": "tableau_mirror.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 47017
+  },
+  {
+   "name": "tableau_pressure.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 82876
+  },
+  {
+   "name": "tableau_silence.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 75946
+  },
+  {
+   "name": "tableau_apology.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 64092
+  },
+  {
+   "name": "tableau_refusal.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 53134
+  },
+  {
+   "name": "tableau_repair.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 63879
+  },
+  {
+   "name": "tableau_farewell.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 73376
+  },
+  {
+   "name": "tableau_jealousy.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 49336
+  },
+  {
+   "name": "tableau_betrayal.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 48796
+  },
+  {
+   "name": "tableau_hope.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 46608
+  },
+  {
+   "name": "tableau_solidarity.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 65382
+  },
+  {
+   "name": "tableau_discovery.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 83047
+  },
+  {
+   "name": "tableau_focus.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 69181
+  },
+  {
+   "name": "tableau_clarity.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 71192
+  },
+  {
+   "name": "tableau_craft.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 61293
+  },
+  {
+   "name": "tableau_spark.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 75274
+  },
+  {
+   "name": "tableau_release.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 60258
+  },
+  {
+   "name": "tableau_counsel.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 60684
+  },
+  {
+   "name": "tableau_wholeness.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 67028
+  },
+  {
+   "name": "tableau_isolation_b.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 58778
+  },
+  {
+   "name": "tableau_pressure_b.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 83238
+  },
+  {
+   "name": "tableau_apology_b.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 52976
+  },
+  {
+   "name": "tableau_repair_b.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 54785
+  },
+  {
+   "name": "tableau_isolation_c.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 55068
+  },
+  {
+   "name": "tableau_pressure_c.jpg",
+   "size": [
+    1100,
+    619
+   ],
+   "bytes": 82040
+  },
+  {
+   "name": "advert_wide.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "bytes": 78985
+  },
+  {
+   "name": "advert_cinema.jpg",
+   "size": [
+    960,
+    402
+   ],
+   "bytes": 32656
+  },
+  {
+   "name": "advert_square.jpg",
+   "size": [
+    540,
+    540
+   ],
+   "bytes": 23358
+  },
+  {
+   "name": "char_01.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21805
+  },
+  {
+   "name": "char_02.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19185
+  },
+  {
+   "name": "char_03.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 26255
+  },
+  {
+   "name": "char_04.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22203
+  },
+  {
+   "name": "char_05.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23218
+  },
+  {
+   "name": "char_06.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 24147
+  },
+  {
+   "name": "char_07.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21850
+  },
+  {
+   "name": "char_08.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 25053
+  },
+  {
+   "name": "char_09.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23387
+  },
+  {
+   "name": "char_10.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19343
+  },
+  {
+   "name": "char_11.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 31062
+  },
+  {
+   "name": "char_12.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22174
+  },
+  {
+   "name": "char_13.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19876
+  },
+  {
+   "name": "char_14.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 14043
+  },
+  {
+   "name": "char_15.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21481
+  },
+  {
+   "name": "char_16.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23454
+  },
+  {
+   "name": "char_17.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 29116
+  },
+  {
+   "name": "char_18.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 27712
+  },
+  {
+   "name": "char_19.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22079
+  },
+  {
+   "name": "char_20.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 26024
+  },
+  {
+   "name": "char_21.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 30480
+  },
+  {
+   "name": "char_22.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 14473
+  },
+  {
+   "name": "char_23.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21270
+  },
+  {
+   "name": "char_24.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 14116
+  },
+  {
+   "name": "char_25.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19369
+  },
+  {
+   "name": "char_26.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22431
+  },
+  {
+   "name": "char_27.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19729
+  },
+  {
+   "name": "char_28.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 24021
+  },
+  {
+   "name": "char_29.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20344
+  },
+  {
+   "name": "char_30.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 16545
+  },
+  {
+   "name": "char_31.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 28285
+  },
+  {
+   "name": "char_32.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22938
+  },
+  {
+   "name": "char_33.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23448
+  },
+  {
+   "name": "char_34.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20511
+  },
+  {
+   "name": "char_35.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20643
+  },
+  {
+   "name": "char_36.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19782
+  },
+  {
+   "name": "char_37.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 15597
+  },
+  {
+   "name": "char_38.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 25597
+  },
+  {
+   "name": "char_39.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21494
+  },
+  {
+   "name": "char_40.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 18667
+  },
+  {
+   "name": "char_41.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22506
+  },
+  {
+   "name": "char_42.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22887
+  },
+  {
+   "name": "char_43.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 26708
+  },
+  {
+   "name": "char_44.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20995
+  },
+  {
+   "name": "char_45.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 26862
+  },
+  {
+   "name": "char_46.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21182
+  },
+  {
+   "name": "char_47.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 18981
+  },
+  {
+   "name": "char_48.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22060
+  },
+  {
+   "name": "char_49.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 26609
+  },
+  {
+   "name": "char_50.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20291
+  },
+  {
+   "name": "char_51.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23766
+  },
+  {
+   "name": "char_52.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 19239
+  },
+  {
+   "name": "char_53.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 14526
+  },
+  {
+   "name": "char_54.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 27583
+  },
+  {
+   "name": "char_55.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 18440
+  },
+  {
+   "name": "char_56.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21956
+  },
+  {
+   "name": "char_57.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 21052
+  },
+  {
+   "name": "char_58.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 17055
+  },
+  {
+   "name": "char_59.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20871
+  },
+  {
+   "name": "char_60.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22269
+  },
+  {
+   "name": "char_61.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 23925
+  },
+  {
+   "name": "char_62.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20443
+  },
+  {
+   "name": "char_63.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 16767
+  },
+  {
+   "name": "char_64.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 24506
+  },
+  {
+   "name": "char_65.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 22172
+  },
+  {
+   "name": "char_66.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 18220
+  },
+  {
+   "name": "char_67.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 24089
+  },
+  {
+   "name": "char_68.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 15041
+  },
+  {
+   "name": "char_69.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 25251
+  },
+  {
+   "name": "char_70.jpg",
+   "size": [
+    420,
+    420
+   ],
+   "bytes": 20550
+  },
+  {
+   "name": "WAEYUK_GROUP_INTRO.mp4",
+   "size": null,
+   "bytes": 691755
+  },
+  {
+   "name": "WAEYUK_GROUP_INTRO.webm",
+   "size": null,
+   "bytes": 166578
+  },
+  {
+   "name": "WAEYUK_GROUP_INTRO_poster.webp",
+   "size": null,
+   "bytes": 76424
+  },
+  {
+   "name": "WAEYUK_ARENA_ORBIT.mp4",
+   "size": null,
+   "bytes": 1264502
+  },
+  {
+   "name": "WAEYUK_ARENA_ORBIT.webm",
+   "size": null,
+   "bytes": 713509
+  },
+  {
+   "name": "WAEYUK_ARENA_ORBIT_poster.webp",
+   "size": null,
+   "bytes": 89256
+  },
+  {
+   "name": "WAEYUK_TABLEAUX_REEL.mp4",
+   "size": null,
+   "bytes": 5015002
+  },
+  {
+   "name": "WAEYUK_TABLEAUX_REEL.webm",
+   "size": null,
+   "bytes": 3367090
+  },
+  {
+   "name": "WAEYUK_TABLEAUX_REEL_poster.webp",
+   "size": null,
+   "bytes": 59072
+  },
+  {
+   "name": "WAEYUK_VARIANTS_AB.mp4",
+   "size": null,
+   "bytes": 2392308
+  },
+  {
+   "name": "WAEYUK_VARIANTS_AB.webm",
+   "size": null,
+   "bytes": 514273
+  },
+  {
+   "name": "WAEYUK_VARIANTS_AB_poster.webp",
+   "size": null,
+   "bytes": 67368
+  },
+  {
+   "name": "variants_sheet.jpg",
+   "size": [
+    1230,
+    2312
+   ],
+   "bytes": 327885
+  },
+  {
+   "name": "WAEYUK_TABLEAUX_PRINT.pdf",
+   "size": null,
+   "bytes": 3278658
+  },
+  {
+   "name": "print_kit_cover.jpg",
+   "size": [
+    620,
+    877
+   ],
+   "bytes": 73047
+  },
+  {
+   "name": "WAEYUK_CAST_BOOK.pdf",
+   "size": null,
+   "bytes": 11387027
+  },
+  {
+   "name": "cast_book_cover.jpg",
+   "size": [
+    620,
+    877
+   ],
+   "bytes": 22315
+  },
+  {
+   "name": "lineup_new.jpg",
+   "size": [
+    1600,
+    590
+   ],
+   "bytes": 36962
+  },
+  {
+   "name": "world_arena.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "bytes": 172565
+  },
+  {
+   "name": "hulls_master.jpg",
+   "size": [
+    1600,
+    1100
+   ],
+   "bytes": 171577
+  },
+  {
+   "name": "contact_top.jpg",
+   "size": null,
+   "bytes": 560120
+  },
+  {
+   "name": "contact_full.jpg",
+   "size": null,
+   "bytes": 902765
+  },
+  {
+   "name": "rig_pose_rest.webp",
+   "size": null,
+   "bytes": 21764
+  },
+  {
+   "name": "rig_pose_arm.webp",
+   "size": null,
+   "bytes": 22862
+  },
+  {
+   "name": "rig_pose_twist.webp",
+   "size": null,
+   "bytes": 27292
+  },
+  {
+   "name": "WAEYUK_RIG_IDLE.mp4",
+   "size": null,
+   "bytes": 269713
+  },
+  {
+   "name": "WAEYUK_RIG_IDLE.webm",
+   "size": null,
+   "bytes": 48443
+  },
+  {
+   "name": "WAEYUK_RIG_IDLE_poster.webp",
+   "size": null,
+   "bytes": 18328
+  },
+  {
+   "name": "char_angles_proof.jpg",
+   "size": null,
+   "bytes": 427941
+  },
+  {
+   "name": "char_angles_sheet.jpg",
+   "size": null,
+   "bytes": 1579196
+  }
+ ],
+ "turntables": [
+  {
+   "character": "01",
+   "file": "turntable_01.webp",
+   "bytes": 126840
+  },
+  {
+   "character": "13",
+   "file": "turntable_13.webp",
+   "bytes": 143468
+  },
+  {
+   "character": "24",
+   "file": "turntable_24.webp",
+   "bytes": 97818
+  }
+ ],
+ "total_bytes": 38444680
+}
